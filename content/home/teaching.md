@@ -39,6 +39,18 @@ design:
 
 <div style="margin-bottom: 1.6rem; line-height: 1.6;">
   <div style="font-size: 1.05rem;">
+    <strong>Python语言与文本数据分析</strong>
+    &ensp;<span style="display:inline-block;background:#0f766e;color:#ffffff;padding:1px 9px;border-radius:10px;font-size:0.78rem;font-weight:600;vertical-align:2px;">课程</span>
+    &ensp;<span style="color:#6b7280;font-size:0.9rem;">课程课件</span>
+  </div>
+  <div style="color:#374151;margin-top:4px;">Python 编程基础、文本数据处理、词嵌入模型与大语言模型在经济金融研究中的应用。</div>
+  <div style="margin-top:4px;">
+    <a href="https://github.com/colorfulsnk/python-text-analysis-course" target="_blank" rel="noopener">GitHub 仓库 · 课件下载</a>
+  </div>
+</div>
+
+<div style="margin-bottom: 1.6rem; line-height: 1.6;">
+  <div style="font-size: 1.05rem;">
     <strong>《大数据分析：Python实践与大型语言模型应用》</strong>
     &ensp;<span style="display:inline-block;background:#1f6feb;color:#ffffff;padding:1px 9px;border-radius:10px;font-size:0.78rem;font-weight:600;vertical-align:2px;">教材</span>
     &ensp;<span style="color:#6b7280;font-size:0.9rem;">东北财经大学出版社 · 2026</span>
